@@ -9,4 +9,5 @@ if __name__ == "__main__":
     my_list = []
     add_item(my_list, "Яблука")
     add_item(my_list, "Молоко")
+    add_item(my_list, "Банан")
     show_list(my_list)
